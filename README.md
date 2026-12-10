@@ -1,79 +1,40 @@
-# Guía de Instalación y Ejecución de Códigos
+# Prueba diagnóstica — Lenguajes y Compiladores
 
-## Requisitos Previos
+Tres ejercicios de análisis léxico en Python, hechos como prueba diagnóstica de la materia **Lenguajes y Compiladores**. Cada script trabaja sobre una cadena de texto y aplica un concepto básico de lexicografía.
 
-Para ejecutar los códigos, necesitarás tener instalado Python en tu sistema. A continuación, se detallan los pasos para instalar Python y ejecutar los scripts.
+## Ejercicios
 
-### Instalación de Python
+| Script | Qué hace |
+| --- | --- |
+| `01. cadena_numeros.py` | Cuenta los números reales de una cadena con el formato `a.bbbb` |
+| `02. notacion_cientifica.py` | Reconoce números en notación científica |
+| `03. cadena_palabras_reservadas.py` | Identifica palabras reservadas dentro de una cadena |
 
-1. **Descargar Python**:
-   - Ve al sitio web oficial de Python: [python.org](https://www.python.org/)
-   - Descarga la última versión de Python compatible con tu sistema operativo.
+## Requisitos
 
-2. **Instalar Python**:
-   - Ejecuta el instalador descargado.
-   - Asegúrate de marcar la opción "Add Python to PATH" durante la instalación.
-   - Sigue las instrucciones del instalador para completar la instalación.
+- Python 3.8 o superior. No hay dependencias externas.
 
-3. **Verificar la Instalación**:
-   - Abre una terminal o línea de comandos.
-   - Ejecuta el siguiente comando para verificar que Python se haya instalado correctamente:
-     ```sh
-     python --version
-     ```
-   - Deberías ver la versión de Python instalada.
+## Ejecución
 
-## Ejecución de los Scripts
+Cada script se ejecuta por separado:
 
-### Script 01: `cadena_numeros.py`
+```bash
+python "01. cadena_numeros.py"
+python "02. notacion_cientifica.py"
+python "03. cadena_palabras_reservadas.py"
+```
 
-Este script cuenta la cantidad de números reales en una cadena que cumplen con el formato `a.bbbb`.
+Los datos de entrada están dentro de cada archivo; edítalos para probar otras cadenas.
 
-1. **Navegar al Directorio**:
-   - Abre una terminal o línea de comandos.
-   - Navega al directorio donde se encuentra el script: (es un ejemplo)
-     ```sh
-     cd /c:/Users/mmfro/OneDrive/Documentos/7to semestre/Lenguajes/Codigos/Prueba diagnostica/
-     ```
+## Estructura
 
-2. **Ejecutar el Script**:
-   - Ejecuta el script con el siguiente comando:
-     ```sh
-     python "01. cadena_numeros.py"
-     ```
+```
+01. cadena_numeros.py
+02. notacion_cientifica.py
+03. cadena_palabras_reservadas.py
+```
 
-### Script 02: `notacion_cientifica.py`
+## Notas
 
-Este script evalúa expresiones en notación científica y realiza operaciones matemáticas.
-
-1. **Navegar al Directorio**:
-   - Abre una terminal o línea de comandos.
-   - Navega al directorio donde se encuentra el script: (es un ejemplo)
-     ```sh
-     cd /c:/Users/mmfro/OneDrive/Documentos/7to semestre/Lenguajes/Codigos/Prueba diagnostica/
-     ```
-
-2. **Ejecutar el Script**:
-   - Ejecuta el script con el siguiente comando:
-     ```sh
-     python "02. notacion_cientifica.py"
-     ```
-
-### Script 03: `cadena_palabras_reservadas.py`
-
-Este script cuenta la cantidad de palabras reservadas en un fragmento de código.
-
-1. **Navegar al Directorio**:
-   - Abre una terminal o línea de comandos.
-   - Navega al directorio donde se encuentra el script: (es un ejemplo)
-     ```sh
-     cd /c:/Users/mmfro/OneDrive/Documentos/7to semestre/Lenguajes/Codigos/Prueba diagnostica/
-     ```
-
-2. **Ejecutar el Script**:
-   - Ejecuta el script con el siguiente comando:
-     ```sh
-     python "03. cadena_palabras_reservadas.py"
-     ```
-
-Siguiendo estos pasos, podrás instalar Python y ejecutar los scripts proporcionados para realizar las tareas específicas descritas en cada uno. Si tienes alguna pregunta o encuentras algún problema, no dudes en buscar ayuda en la documentación oficial de Python o en foros de programación.
+- Son ejercicios académicos, sin entrada por consola ni interfaz.
+- Los nombres de archivo conservan los espacios y el guion bajo para coincidir con la entrega original.
